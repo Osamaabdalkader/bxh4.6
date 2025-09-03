@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسريع - الرئيسية</title>
+    <link rel="stylesheet" href="style-index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- الهيدر الثابت -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>تسريع</h1>
+            </div>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="ابحث عن منتج أو خدمة...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="filters">
+                    <select id="category-filter">
+                        <option value="">جميع التصنيفات</option>
+                        <option value="electronics">إلكترونيات</option>
+                        <option value="clothing">ملابس</option>
+                        <option value="jobs">وظائف</option>
+                        <option value="vehicles">مركبات</option>
+                        <option value="realestate">عقارات</option>
+                    </select>
+                    
+                    <select id="location-filter">
+                        <option value="">جميع المواقع</option>
+                        <option value="taiz">تعز</option>
+                        <option value="aden">عدن</option>
+                        <option value="sanaa">صنعاء</option>
+                        <option value="hodeidah">الحديدة</option>
+                        <option value="mareb">مارب</option>
+                        <option value="ibb">إب</option>
+                        <option value="hadramout">حضرموت</option>
+                        <option value="dhamar">ذمار</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="header-icons">
+                <div class="icon notification">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="icon user-account" id="userAccount">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- محتوى الصفحة الرئيسية -->
+    <main>
+        <div class="container">
+            <h2 class="section-title">أحدث المنتجات</h2>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- سيتم ملء هذا القسم بالمنتجات من Firebase -->
+            </div>
+        </div>
+    </main>
+
+    <!-- الشريط السفلي الثابت -->
+    <footer>
+        <div class="footer-nav">
+            <div class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>الرئيسية</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-shopping-cart"></i>
+                <span>السلة</span>
+            </div>
+            <div class="nav-item add-product">
+                <i class="fas fa-plus"></i>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-headset"></i>
+                <span>الدعم</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-ellipsis-h"></i>
+                <span>المزيد</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة تسجيل الدخول/الحساب -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="authContent">
+                <!-- سيتم تحميل محتوى المصادقة هنا -->
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script-index.js"></script>
+</body>
+</html>

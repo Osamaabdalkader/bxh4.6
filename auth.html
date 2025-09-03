@@ -1,0 +1,75 @@
+<div class="auth-container">
+    <div class="auth-tabs">
+        <button class="tab-btn active" data-tab="login">تسجيل الدخول</button>
+        <button class="tab-btn" data-tab="signup">إنشاء حساب</button>
+    </div>
+
+    <div class="tab-content">
+        <!-- نموذج تسجيل الدخول -->
+        <form id="loginForm" class="auth-form active">
+            <div class="form-group">
+                <label for="loginEmail">البريد الإلكتروني</label>
+                <input type="email" id="loginEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">كلمة المرور</label>
+                <input type="password" id="loginPassword" required>
+            </div>
+            <button type="submit" class="btn-primary">تسجيل الدخول</button>
+        </form>
+
+        <!-- نموذج إنشاء حساب -->
+        <form id="signupForm" class="auth-form">
+            <div class="form-group">
+                <label for="signupName">الاسم الكامل</label>
+                <input type="text" id="signupName" required>
+            </div>
+            <div class="form-group">
+                <label for="signupEmail">البريد الإلكتروني</label>
+                <input type="email" id="signupEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="signupPhone">رقم الهاتف</label>
+                <input type="tel" id="signupPhone" required>
+            </div>
+            <div class="form-group">
+                <label for="signupLocation">المحافظة</label>
+                <select id="signupLocation" required>
+                    <option value="">اختر المحافظة</option>
+                    <option value="taiz">تعز</option>
+                    <option value="aden">عدن</option>
+                    <option value="sanaa">صنعاء</option>
+                    <option value="hodeidah">الحديدة</option>
+                    <option value="mareb">مارب</option>
+                    <option value="ibb">إب</option>
+                    <option value="hadramout">حضرموت</option>
+                    <option value="dhamar">ذمار</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="signupPassword">كلمة المرور</label>
+                <input type="password" id="signupPassword" required>
+            </div>
+            <div class="form-group">
+                <label for="signupConfirmPassword">تأكيد كلمة المرور</label>
+                <input type="password" id="signupConfirmPassword" required>
+            </div>
+            <button type="submit" class="btn-primary">إنشاء حساب</button>
+        </form>
+    </div>
+
+    <div class="auth-status" id="authStatus"></div>
+
+    <div class="user-profile" id="userProfile" style="display: none;">
+        <div class="profile-header">
+            <i class="fas fa-user-circle"></i>
+            <h3 id="profileName"></h3>
+        </div>
+        <div class="profile-details">
+            <p><strong>البريد الإلكتروني:</strong> <span id="profileEmail"></span></p>
+            <p><strong>رقم الهاتف:</strong> <span id="profilePhone"></span></p>
+            <p><strong>المحافظة:</strong> <span id="profileLocation"></span></p>
+        </div>
+        <button id="logoutBtn" class="btn-secondary">تسجيل الخروج</button>
+    </div>
+</div>
